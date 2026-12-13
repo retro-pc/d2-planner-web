@@ -1,0 +1,5596 @@
+[
+  {
+    "id": "d2r-warlock-condottiere",
+    "class": "war",
+    "value": "Condottiere",
+    "skills": [
+      "Blood Oath",
+      "Consume",
+      "Mirrored Blades",
+      "Hex Purge"
+    ],
+    "version": "d2r",
+    "items": {
+      "1": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "utp",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword067",
+        "defense": 524,
+        "sockets": 4,
+        "stats": {
+          "item_armor_percent": 215,
+          "item_maxdurability_percent": 15,
+          "item_maxdamage_percent": 300,
+          "item_mindamage_percent": 300,
+          "fireresist": 30,
+          "lightresist": 30,
+          "coldresist": 30,
+          "poisonresist": 30,
+          "item_fastercastrate": 25,
+          "item_damagetomana": 12,
+          "item_skillongethit#60#20": 15,
+          "item_hp_perlevel": 12
+        },
+        "socketedItems": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "superior": {
+          "qm007": [
+            15,
+            15
+          ]
+        },
+        "uniqueValues": [
+          200,
+          300,
+          25,
+          15,
+          12,
+          12,
+          30
+        ],
+        "description": ""
+      },
+      "2": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r01",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "3": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r12",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "4": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r14",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "5": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r28",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "6": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xhm",
+        "ilvl": 24,
+        "quality": 5,
+        "unique": "set104",
+        "defense": 98,
+        "sockets": 1,
+        "stats": {
+          "strength": 15,
+          "item_armor_percent": 120,
+          "item_fastergethitrate": 30,
+          "item_crushingblow": 35,
+          "item_deadlystrike": 15
+        },
+        "socketedItems": [
+          7
+        ],
+        "uniqueValues": [
+          120,
+          30,
+          35,
+          15,
+          15
+        ],
+        "description": ""
+      },
+      "7": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cjw",
+        "ilvl": 99,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique424",
+        "stats": {
+          "item_maxdamage_percent": 50,
+          "item_mindamage_percent": 50,
+          "mindamage": 10,
+          "maxdamage": 30,
+          "item_goldbonus": 44,
+          "item_magicbonus": 34,
+          "item_addexperience": 3,
+          "item_skillongethit#267#1": 15,
+          "passive_dmg_pierce": 10
+        },
+        "uniqueValues": [
+          15,
+          50,
+          10,
+          10,
+          3,
+          34,
+          44
+        ],
+        "description": ""
+      },
+      "8": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "amu",
+        "ilvl": 99,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique276",
+        "stats": {
+          "lightresist": 35,
+          "lightmindam": 1,
+          "lightmaxdam": 30,
+          "item_fasterattackrate": 20,
+          "item_allskills": 1,
+          "item_attackertakeslightdamage": 15,
+          "item_deadlystrike_perlevel": 3
+        },
+        "uniqueValues": [
+          35,
+          1,
+          20,
+          1,
+          3,
+          15
+        ],
+        "description": ""
+      },
+      "9": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xhb",
+        "ilvl": 99,
+        "quality": 6,
+        "unique": "unique241",
+        "defense": 53,
+        "stats": {
+          "maxstamina": 20,
+          "item_armor_percent": 200,
+          "maxdurability": 10,
+          "item_req_percent": -25,
+          "item_fastermovevelocity": 30,
+          "item_openwounds": 10,
+          "item_crushingblow": 15,
+          "item_deadlystrike": 15
+        },
+        "uniqueValues": [
+          -25,
+          15,
+          30,
+          15,
+          10,
+          200,
+          10,
+          20
+        ],
+        "description": ""
+      },
+      "10": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rin",
+        "ilvl": 96,
+        "quality": 6,
+        "iconIndex": 2,
+        "unique": "unique275",
+        "stats": {
+          "dexterity": 20,
+          "maxmana": 40,
+          "tohit": 250,
+          "coldmindam": 15,
+          "coldmaxdam": 45,
+          "coldlength": 100,
+          "item_absorbcold_percent": 20,
+          "item_cannotbefrozen": 1
+        },
+        "uniqueValues": [
+          1,
+          15,
+          20,
+          40,
+          20,
+          250
+        ],
+        "description": ""
+      },
+      "11": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rin",
+        "ilvl": 90,
+        "quality": 4,
+        "iconIndex": 0,
+        "name": "Beast circle",
+        "stats": {
+          "tohit": 120,
+          "poisonresist": 30,
+          "lifedrainmindam": 4,
+          "manadrainmindam": 7,
+          "item_levelreq": 18,
+          "item_fastercastrate": 10
+        },
+        "mods": {
+          "mp243": [
+            120
+          ],
+          "mp412": [
+            30
+          ],
+          "ms174": [
+            10
+          ],
+          "ms355": [
+            4
+          ],
+          "mp033": [
+            120
+          ],
+          "ms022": [
+            10
+          ]
+        },
+        "description": ""
+      },
+      "12": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "ulg",
+        "ilvl": 93,
+        "quality": 5,
+        "unique": "set096",
+        "defense": 62,
+        "stats": {
+          "armorclass": 25,
+          "fireresist": 50,
+          "item_fasterattackrate": 20,
+          "item_demondamage_percent": 350,
+          "item_skillonhit#101#10": 3
+        },
+        "uniqueValues": [
+          25,
+          20,
+          50,
+          350,
+          3
+        ],
+        "description": ""
+      },
+      "13": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "ulc",
+        "ilvl": 97,
+        "quality": 6,
+        "unique": "unique373",
+        "defense": 62,
+        "stats": {
+          "item_armor_percent": 120,
+          "item_maxmana_percent": 5,
+          "item_fastercastrate": 20,
+          "item_allskills": 1,
+          "item_slow": 10,
+          "item_charged_skill#278#3": 11
+        },
+        "uniqueValues": [
+          120,
+          20,
+          3,
+          1,
+          10,
+          5
+        ],
+        "description": ""
+      },
+      "14": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm2",
+        "ilvl": 92,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique400",
+        "stats": {
+          "strength": 20,
+          "energy": 20,
+          "dexterity": 20,
+          "vitality": 20,
+          "fireresist": 20,
+          "lightresist": 20,
+          "coldresist": 20,
+          "poisonresist": 20,
+          "item_addclassskills#7": 3,
+          "item_lightradius": 8,
+          "item_skillonhit#197#5": 10,
+          "item_charged_skill#62#30": 10
+        },
+        "uniqueValues": [
+          7,
+          20,
+          20,
+          8,
+          10,
+          10
+        ],
+        "description": ""
+      },
+      "15": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 1,
+        "quality": 6,
+        "iconIndex": 1,
+        "unique": "unique381",
+        "stats": {
+          "strength": 20,
+          "energy": 20,
+          "dexterity": 20,
+          "vitality": 20,
+          "fireresist": 20,
+          "lightresist": 20,
+          "coldresist": 20,
+          "poisonresist": 20,
+          "item_addexperience": 10,
+          "item_allskills": 1
+        },
+        "uniqueValues": [
+          1,
+          20,
+          20,
+          10
+        ],
+        "description": ""
+      },
+      "16": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "17": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "18": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "19": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "20": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "21": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "22": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "23": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "24": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "25": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "26": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "umc",
+        "ilvl": 99,
+        "quality": 6,
+        "unique": "unique376",
+        "defense": 65,
+        "stats": {
+          "vitality": 40,
+          "maxstamina": 120,
+          "item_armor_percent": 140,
+          "damageresist": 15,
+          "hpregen": 13,
+          "item_fastergethitrate": 10
+        },
+        "uniqueValues": [
+          140,
+          40,
+          120,
+          10,
+          15,
+          13
+        ],
+        "description": ""
+      },
+      "27": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "umg",
+        "ilvl": 90,
+        "quality": 8,
+        "name": "Gale grasp",
+        "defense": 67,
+        "stats": {
+          "lifedrainmindam": 3,
+          "manadrainmindam": 3,
+          "item_attackertakesdamage": 7,
+          "item_knockback": 1,
+          "item_levelreq": 22,
+          "item_fasterattackrate": 20,
+          "item_skillonhit#44#5": 4
+        },
+        "description": ""
+      },
+      "28": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rin",
+        "ilvl": 97,
+        "quality": 6,
+        "iconIndex": 4,
+        "unique": "unique268",
+        "stats": {
+          "maxstamina": 50,
+          "lifedrainmindam": 5,
+          "item_allskills": 1,
+          "item_hp_perlevel": 4
+        },
+        "uniqueValues": [
+          4,
+          1,
+          5,
+          50
+        ],
+        "description": ""
+      },
+      "29": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "30": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "31": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "32": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "33": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "34": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "ibk",
+        "ilvl": 99,
+        "quality": 1,
+        "quantity": 20,
+        "stats": {},
+        "description": ""
+      },
+      "35": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "36": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "37": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "mp5",
+        "quality": 1,
+        "description": ""
+      },
+      "38": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "mp5",
+        "quality": 1,
+        "description": ""
+      },
+      "39": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "mp5",
+        "quality": 1,
+        "description": ""
+      },
+      "40": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "mp5",
+        "quality": 1,
+        "description": ""
+      },
+      "41": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa2",
+        "ilvl": 85,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "42": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa1",
+        "ilvl": 88,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "43": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "box",
+        "ilvl": 1,
+        "quality": 1,
+        "stats": {},
+        "description": ""
+      },
+      "44": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "45": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "46": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "47": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rvs",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "48": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rvl",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "49": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rvl",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "50": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rvl",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "51": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "52": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "53": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "54": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "55": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "56": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "7sp",
+        "ilvl": 99,
+        "quality": 6,
+        "unique": "unique296",
+        "sockets": 1,
+        "stats": {
+          "item_maxdamage_percent": 230,
+          "item_mindamage_percent": 230,
+          "fireresist": 20,
+          "firemindam": 222,
+          "firemaxdam": 333,
+          "lifedrainmindam": 13,
+          "item_demondamage_percent": 123,
+          "item_charged_skill#52#23": 20,
+          "item_replenish_durability": 5,
+          "item_undeaddamage_percent": 50
+        },
+        "uniqueValues": [
+          230,
+          222,
+          13,
+          20,
+          5,
+          123,
+          20
+        ],
+        "description": ""
+      },
+      "57": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "tbk",
+        "ilvl": 99,
+        "quality": 1,
+        "quantity": 16,
+        "stats": {},
+        "description": ""
+      },
+      "58": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cs2",
+        "ilvl": 69,
+        "quality": 6,
+        "iconIndex": 2,
+        "unique": "unique436",
+        "stats": {
+          "maxhp": 61,
+          "magic_damage_reduction": 8,
+          "damageresist": -10,
+          "item_goldbonus": 36,
+          "item_fastergethitrate": 18,
+          "item_pierce_damage_immunity": 300,
+          "passive_dmg_pierce": 7
+        },
+        "uniqueValues": [
+          300,
+          -10,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "description": ""
+      },
+      "59": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cqv",
+        "ilvl": 99,
+        "quality": 1,
+        "quantity": 385,
+        "stats": {},
+        "description": ""
+      },
+      "60": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "6hx",
+        "ilvl": 41,
+        "quality": 7,
+        "unique": "runeword109",
+        "sockets": 5,
+        "stats": {
+          "vitality": 24,
+          "item_maxdamage_percent": 390,
+          "item_mindamage_percent": 390,
+          "fireresist": 40,
+          "lightresist": 40,
+          "coldresist": 40,
+          "poisonresist": 40,
+          "item_allskills": 3,
+          "item_aura#113": 12,
+          "item_pierce": 100
+        },
+        "socketedItems": [
+          61,
+          62,
+          63,
+          64,
+          65
+        ],
+        "superior": {
+          "qm001": [
+            15
+          ]
+        },
+        "uniqueValues": [
+          3,
+          375,
+          12,
+          100,
+          24,
+          40
+        ],
+        "description": ""
+      },
+      "61": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r32",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "62": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r13",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "63": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r25",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "64": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r10",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "65": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r06",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "66": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "fla",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword039",
+        "sockets": 5,
+        "stats": {
+          "item_maxdamage_percent": 239,
+          "item_mindamage_percent": 239,
+          "item_nonclassskill#149": 6,
+          "item_nonclassskill#155": 6,
+          "hpregen": 12,
+          "item_fasterattackrate": 40,
+          "item_nonclassskill#146": 4,
+          "item_allskills": 1,
+          "item_undeaddamage_percent": 50
+        },
+        "socketedItems": [
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "superior": {
+          "qm001": [
+            1
+          ]
+        },
+        "uniqueValues": [
+          40,
+          240,
+          1,
+          6,
+          6,
+          4,
+          12
+        ],
+        "description": ""
+      },
+      "67": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r11",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "68": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r08",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "69": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r23",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "70": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r24",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "71": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r27",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "72": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "uit",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword155",
+        "defense": 148,
+        "sockets": 4,
+        "stats": {
+          "item_armor_percent": 15,
+          "toblock": 15,
+          "item_maxdurability_percent": 15,
+          "item_fasterblockrate": 15,
+          "vitality": 22,
+          "maxmana": 112,
+          "armorclass_vs_missile": 250,
+          "item_fastergethitrate": 55,
+          "item_fastercastrate": 35,
+          "item_allskills": 2,
+          "item_absorbmagic": 8
+        },
+        "socketedItems": [
+          73,
+          74,
+          75,
+          76
+        ],
+        "superior": {
+          "qm007": [
+            15,
+            15
+          ]
+        },
+        "uniqueValues": [
+          55,
+          112,
+          250,
+          22,
+          35,
+          8,
+          2
+        ],
+        "description": ""
+      },
+      "73": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r07",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "74": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r10",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "75": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r09",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "76": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r11",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "77": {
+        "unidentified": false,
+        "ethereal": true,
+        "base": "utp",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword040",
+        "defense": 524,
+        "sockets": 4,
+        "stats": {
+          "item_armor_percent": 85,
+          "item_maxdurability_percent": 15,
+          "strength": 20,
+          "fireresist": 50,
+          "lightresist": 50,
+          "coldresist": 50,
+          "poisonresist": 50,
+          "lifedrainmindam": 8,
+          "item_demondamage_percent": 200,
+          "item_undeaddamage_percent": 100,
+          "item_allskills": 2
+        },
+        "socketedItems": [
+          78,
+          79,
+          80,
+          81
+        ],
+        "superior": {
+          "qm007": [
+            15,
+            15
+          ]
+        },
+        "uniqueValues": [
+          50,
+          70,
+          200,
+          100,
+          8,
+          2,
+          20
+        ],
+        "description": ""
+      },
+      "78": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r14",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "79": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r22",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "80": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r30",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "81": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r24",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "82": {
+        "unidentified": false,
+        "ethereal": true,
+        "base": "usk",
+        "ilvl": 99,
+        "quality": 6,
+        "unique": "unique345",
+        "defense": 154,
+        "sockets": 1,
+        "stats": {
+          "strength": 30,
+          "item_armor_percent": 150,
+          "fireresist": -30,
+          "poisonresist": 70,
+          "maxpoisonresist": 10,
+          "lifedrainmindam": 10,
+          "item_fasterattackrate": 20,
+          "item_allskills": 2,
+          "item_skillongethit#92#15": 15,
+          "item_charged_skill#278#3": 20
+        },
+        "socketedItems": [
+          83
+        ],
+        "uniqueValues": [
+          150,
+          70,
+          2,
+          10,
+          20,
+          30,
+          15,
+          3,
+          10,
+          -30
+        ],
+        "description": ""
+      },
+      "83": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "jew",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 4,
+        "stats": {
+          "fireresist": 30,
+          "item_fasterattackrate": 15
+        },
+        "mods": {
+          "mp167": [
+            8
+          ],
+          "ms171": [
+            15
+          ]
+        },
+        "description": ""
+      },
+      "84": {
+        "unidentified": false,
+        "ethereal": true,
+        "base": "7sr",
+        "ilvl": 99,
+        "quality": 6,
+        "unique": "unique382",
+        "sockets": 1,
+        "stats": {
+          "item_maxdamage_percent": 230,
+          "item_mindamage_percent": 230,
+          "poisonmindam": 403,
+          "poisonmaxdam": 403,
+          "poisonlength": 250,
+          "item_fasterattackrate": 30,
+          "item_ignoretargetac": 1,
+          "item_allskills": 4,
+          "item_deadlystrike": 50
+        },
+        "socketedItems": [
+          85
+        ],
+        "uniqueValues": [
+          230,
+          403,
+          50,
+          1,
+          4,
+          30
+        ],
+        "description": ""
+      },
+      "85": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cjw",
+        "ilvl": 99,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique424",
+        "stats": {
+          "item_maxdamage_percent": 50,
+          "item_mindamage_percent": 50,
+          "mindamage": 10,
+          "maxdamage": 30,
+          "item_goldbonus": 44,
+          "item_magicbonus": 34,
+          "item_addexperience": 3,
+          "item_skillongethit#267#1": 15,
+          "passive_dmg_pierce": 10
+        },
+        "uniqueValues": [
+          15,
+          50,
+          10,
+          10,
+          3,
+          34,
+          44
+        ],
+        "description": ""
+      }
+    },
+    "state": {
+      "name": "Condottiere",
+      "class": "war",
+      "level": 99,
+      "stats": {
+        "str": 86,
+        "dex": 0,
+        "int": 0,
+        "vit": 419
+      },
+      "skills": {
+        "373": 1,
+        "374": 10,
+        "375": 1,
+        "376": 1,
+        "377": 1,
+        "378": 20,
+        "379": 1,
+        "380": 1,
+        "381": 20,
+        "382": 11,
+        "383": 1,
+        "384": 1,
+        "385": 1,
+        "387": 1,
+        "388": 1,
+        "389": 12,
+        "390": 1,
+        "391": 1,
+        "392": 20,
+        "393": 1,
+        "396": 1,
+        "400": 1
+      },
+      "items": {
+        "tors": 1,
+        "head": 6,
+        "neck": 8,
+        "feet": 9,
+        "lrin": 10,
+        "rrin": 11,
+        "glov": 12,
+        "belt": 13,
+        "larm2": 59,
+        "rarm2": 60,
+        "rarm": 66,
+        "larm": 72
+      },
+      "inventory": [
+        43,
+        null,
+        58,
+        30,
+        31,
+        32,
+        29,
+        16,
+        17,
+        57,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        14,
+        15,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        34,
+        null,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "cube": [],
+      "stash": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        28,
+        27,
+        null,
+        26,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        56,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        33,
+        35,
+        36
+      ],
+      "belt": [
+        52,
+        44,
+        37,
+        47,
+        53,
+        45,
+        38,
+        48,
+        54,
+        46,
+        39,
+        49,
+        55,
+        51,
+        40,
+        50
+      ],
+      "sharedStash": [],
+      "active": {},
+      "merc": "35",
+      "mercLevel": 98,
+      "mercItems": {
+        "tors": 77,
+        "head": 82,
+        "rarm": 84
+      },
+      "difficulty": 2,
+      "weaponSet": 0,
+      "quests": [
+        {
+          "denofevil": true,
+          "radamentslair": true,
+          "thegoldenbird": true,
+          "lamessenstome": true,
+          "thefallenangel": true,
+          "prisonofice": true
+        },
+        {
+          "denofevil": true,
+          "radamentslair": true,
+          "thegoldenbird": true,
+          "lamessenstome": true,
+          "thefallenangel": true,
+          "prisonofice": true
+        },
+        {
+          "denofevil": true,
+          "radamentslair": true,
+          "thegoldenbird": true,
+          "lamessenstome": true,
+          "thefallenangel": true,
+          "prisonofice": true
+        }
+      ],
+      "extraSections": [
+        1,
+        0,
+        108,
+        102,
+        1,
+        0,
+        24,
+        0,
+        1,
+        0,
+        223,
+        1,
+        78,
+        176,
+        8,
+        0,
+        16,
+        0,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        127,
+        0,
+        0,
+        0,
+        85,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        94,
+        1,
+        0,
+        0,
+        94,
+        1,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        6,
+        27,
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        48,
+        254,
+        155,
+        103,
+        102,
+        6,
+        0,
+        56,
+        139,
+        0,
+        14,
+        0,
+        112,
+        22,
+        1,
+        48,
+        168,
+        2,
+        0,
+        0,
+        104,
+        192,
+        141,
+        81,
+        0,
+        240,
+        31
+      ]
+    },
+    "author": "@Убивака"
+  },
+  {
+    "id": "d2r-warlock-lumberjack",
+    "class": "war",
+    "value": "LumberJack",
+    "skills": [
+      "Consume",
+      "Mirrored Blades",
+      "Blood Oath",
+      "Bind Demon"
+    ],
+    "version": "d2r",
+    "items": {
+      "1": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "utp",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword067",
+        "defense": 524,
+        "sockets": 4,
+        "stats": {
+          "item_armor_percent": 215,
+          "item_maxdurability_percent": 15,
+          "item_maxdamage_percent": 300,
+          "item_mindamage_percent": 300,
+          "fireresist": 30,
+          "lightresist": 30,
+          "coldresist": 30,
+          "poisonresist": 30,
+          "item_fastercastrate": 25,
+          "item_damagetomana": 12,
+          "item_skillongethit#60#20": 15,
+          "item_hp_perlevel": 12
+        },
+        "socketedItems": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "superior": {
+          "qm007": [
+            15,
+            15
+          ]
+        },
+        "uniqueValues": [
+          200,
+          300,
+          25,
+          15,
+          12,
+          12,
+          30
+        ],
+        "description": ""
+      },
+      "2": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r01",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "3": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r12",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "4": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r14",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "5": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r28",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "6": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xhm",
+        "ilvl": 24,
+        "quality": 5,
+        "unique": "set104",
+        "defense": 98,
+        "sockets": 1,
+        "stats": {
+          "strength": 15,
+          "item_armor_percent": 120,
+          "item_fastergethitrate": 30,
+          "item_crushingblow": 35,
+          "item_deadlystrike": 15
+        },
+        "socketedItems": [
+          7
+        ],
+        "uniqueValues": [
+          120,
+          30,
+          35,
+          15,
+          15
+        ],
+        "description": ""
+      },
+      "7": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cjw",
+        "ilvl": 99,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique424",
+        "stats": {
+          "item_maxdamage_percent": 50,
+          "item_mindamage_percent": 50,
+          "mindamage": 10,
+          "maxdamage": 30,
+          "item_goldbonus": 44,
+          "item_magicbonus": 34,
+          "item_addexperience": 3,
+          "item_skillongethit#267#1": 15,
+          "passive_dmg_pierce": 10
+        },
+        "uniqueValues": [
+          15,
+          50,
+          10,
+          10,
+          3,
+          34,
+          44
+        ],
+        "description": ""
+      },
+      "8": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "amu",
+        "ilvl": 99,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique276",
+        "stats": {
+          "lightresist": 35,
+          "lightmindam": 1,
+          "lightmaxdam": 30,
+          "item_fasterattackrate": 20,
+          "item_allskills": 1,
+          "item_attackertakeslightdamage": 15,
+          "item_deadlystrike_perlevel": 3
+        },
+        "uniqueValues": [
+          35,
+          1,
+          20,
+          1,
+          3,
+          15
+        ],
+        "description": ""
+      },
+      "9": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xhb",
+        "ilvl": 99,
+        "quality": 6,
+        "unique": "unique241",
+        "defense": 53,
+        "stats": {
+          "maxstamina": 20,
+          "item_armor_percent": 200,
+          "maxdurability": 10,
+          "item_req_percent": -25,
+          "item_fastermovevelocity": 30,
+          "item_openwounds": 10,
+          "item_crushingblow": 15,
+          "item_deadlystrike": 15
+        },
+        "uniqueValues": [
+          -25,
+          15,
+          30,
+          15,
+          10,
+          200,
+          10,
+          20
+        ],
+        "description": ""
+      },
+      "10": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rin",
+        "ilvl": 96,
+        "quality": 6,
+        "iconIndex": 2,
+        "unique": "unique275",
+        "stats": {
+          "dexterity": 20,
+          "maxmana": 40,
+          "tohit": 250,
+          "coldmindam": 15,
+          "coldmaxdam": 45,
+          "coldlength": 100,
+          "item_absorbcold_percent": 20,
+          "item_cannotbefrozen": 1
+        },
+        "uniqueValues": [
+          1,
+          15,
+          20,
+          40,
+          20,
+          250
+        ],
+        "description": ""
+      },
+      "11": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rin",
+        "ilvl": 90,
+        "quality": 4,
+        "iconIndex": 0,
+        "name": "Beast circle",
+        "stats": {
+          "tohit": 120,
+          "poisonresist": 30,
+          "lifedrainmindam": 4,
+          "manadrainmindam": 7,
+          "item_levelreq": 18,
+          "item_fastercastrate": 10
+        },
+        "mods": {
+          "mp243": [
+            120
+          ],
+          "mp412": [
+            30
+          ],
+          "ms174": [
+            10
+          ],
+          "ms355": [
+            4
+          ],
+          "mp033": [
+            120
+          ],
+          "ms022": [
+            10
+          ]
+        },
+        "description": ""
+      },
+      "12": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "ulg",
+        "ilvl": 93,
+        "quality": 5,
+        "unique": "set096",
+        "defense": 62,
+        "stats": {
+          "armorclass": 25,
+          "fireresist": 50,
+          "item_fasterattackrate": 20,
+          "item_demondamage_percent": 350,
+          "item_skillonhit#101#10": 3
+        },
+        "uniqueValues": [
+          25,
+          20,
+          50,
+          350,
+          3
+        ],
+        "description": ""
+      },
+      "13": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "ulc",
+        "ilvl": 97,
+        "quality": 6,
+        "unique": "unique373",
+        "defense": 62,
+        "stats": {
+          "item_armor_percent": 120,
+          "item_maxmana_percent": 5,
+          "item_fastercastrate": 20,
+          "item_allskills": 1,
+          "item_slow": 10,
+          "item_charged_skill#278#3": 11
+        },
+        "uniqueValues": [
+          120,
+          20,
+          3,
+          1,
+          10,
+          5
+        ],
+        "description": ""
+      },
+      "14": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm2",
+        "ilvl": 92,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique400",
+        "stats": {
+          "strength": 20,
+          "energy": 20,
+          "dexterity": 20,
+          "vitality": 20,
+          "fireresist": 20,
+          "lightresist": 20,
+          "coldresist": 20,
+          "poisonresist": 20,
+          "item_addclassskills#7": 3,
+          "item_lightradius": 8,
+          "item_skillonhit#197#5": 10,
+          "item_charged_skill#62#30": 10
+        },
+        "uniqueValues": [
+          7,
+          20,
+          20,
+          8,
+          10,
+          10
+        ],
+        "description": ""
+      },
+      "15": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 1,
+        "quality": 6,
+        "iconIndex": 1,
+        "unique": "unique381",
+        "stats": {
+          "strength": 20,
+          "energy": 20,
+          "dexterity": 20,
+          "vitality": 20,
+          "fireresist": 20,
+          "lightresist": 20,
+          "coldresist": 20,
+          "poisonresist": 20,
+          "item_addexperience": 10,
+          "item_allskills": 1
+        },
+        "uniqueValues": [
+          1,
+          20,
+          20,
+          10
+        ],
+        "description": ""
+      },
+      "16": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "17": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "18": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "19": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "20": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rin",
+        "ilvl": 97,
+        "quality": 6,
+        "iconIndex": 4,
+        "unique": "unique268",
+        "stats": {
+          "maxstamina": 50,
+          "lifedrainmindam": 5,
+          "item_allskills": 1,
+          "item_hp_perlevel": 4
+        },
+        "uniqueValues": [
+          4,
+          1,
+          5,
+          50
+        ],
+        "description": ""
+      },
+      "21": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa5",
+        "ilvl": 75,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "22": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa5",
+        "ilvl": 75,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "23": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa5",
+        "ilvl": 75,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "24": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa5",
+        "ilvl": 75,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "25": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa5",
+        "ilvl": 75,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "26": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa5",
+        "ilvl": 75,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "27": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa5",
+        "ilvl": 75,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "28": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa5",
+        "ilvl": 75,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "29": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa5",
+        "ilvl": 75,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "30": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xvg",
+        "ilvl": 68,
+        "quality": 8,
+        "name": "Blood touch",
+        "defense": 39,
+        "stats": {
+          "strength": 15,
+          "maxhp": 40,
+          "poisonresist": 30,
+          "lifedrainmindam": 6,
+          "item_fasterattackrate": 20,
+          "item_crushingblow": 10
+        },
+        "mods": {
+          "mp412": [
+            30
+          ],
+          "ms563": [
+            -5
+          ],
+          "mp434": [
+            2
+          ],
+          "ms170": [
+            20
+          ]
+        },
+        "description": ""
+      },
+      "31": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 1,
+        "stats": {
+          "maxhp": 20,
+          "tohit": 20,
+          "maxdamage": 3
+        },
+        "mods": {
+          "mp256": [
+            20,
+            3
+          ],
+          "ms349": [
+            20
+          ]
+        },
+        "description": ""
+      },
+      "32": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 1,
+        "stats": {
+          "maxhp": 20,
+          "tohit": 20,
+          "maxdamage": 3
+        },
+        "mods": {
+          "mp256": [
+            20,
+            3
+          ],
+          "ms349": [
+            20
+          ]
+        },
+        "description": ""
+      },
+      "33": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 1,
+        "stats": {
+          "maxhp": 20,
+          "tohit": 20,
+          "maxdamage": 3
+        },
+        "mods": {
+          "mp256": [
+            20,
+            3
+          ],
+          "ms349": [
+            20
+          ]
+        },
+        "description": ""
+      },
+      "34": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 1,
+        "stats": {
+          "maxhp": 20,
+          "tohit": 20,
+          "maxdamage": 3
+        },
+        "mods": {
+          "mp256": [
+            20,
+            3
+          ],
+          "ms349": [
+            20
+          ]
+        },
+        "description": ""
+      },
+      "35": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 1,
+        "stats": {
+          "maxhp": 20,
+          "tohit": 20,
+          "maxdamage": 3
+        },
+        "mods": {
+          "mp256": [
+            20,
+            3
+          ],
+          "ms349": [
+            20
+          ]
+        },
+        "description": ""
+      },
+      "36": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 1,
+        "stats": {
+          "maxhp": 20,
+          "tohit": 20,
+          "maxdamage": 3
+        },
+        "mods": {
+          "mp256": [
+            20,
+            3
+          ],
+          "ms349": [
+            20
+          ]
+        },
+        "description": ""
+      },
+      "37": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 1,
+        "stats": {
+          "maxhp": 20,
+          "tohit": 20,
+          "maxdamage": 3
+        },
+        "mods": {
+          "mp256": [
+            20,
+            3
+          ],
+          "ms349": [
+            20
+          ]
+        },
+        "description": ""
+      },
+      "38": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 1,
+        "stats": {
+          "maxhp": 20,
+          "tohit": 20,
+          "maxdamage": 3
+        },
+        "mods": {
+          "mp256": [
+            20,
+            3
+          ],
+          "ms349": [
+            20
+          ]
+        },
+        "description": ""
+      },
+      "39": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cs2",
+        "ilvl": 69,
+        "quality": 6,
+        "iconIndex": 1,
+        "unique": "unique436",
+        "stats": {
+          "maxmana": 48,
+          "magic_damage_reduction": 7,
+          "damageresist": -10,
+          "item_goldbonus": 33,
+          "item_fastergethitrate": 21,
+          "item_pierce_damage_immunity": 300,
+          "passive_dmg_pierce": 10
+        },
+        "uniqueValues": [
+          300,
+          -10,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "description": ""
+      },
+      "40": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "41": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "42": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "43": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xa5",
+        "ilvl": 75,
+        "quality": 1,
+        "stats": {},
+        "quantity": 0,
+        "description": ""
+      },
+      "44": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "tohit": 76,
+          "maxdamage": 10
+        },
+        "mods": {
+          "mp253": [
+            76,
+            10
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "45": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "umc",
+        "ilvl": 99,
+        "quality": 6,
+        "unique": "unique376",
+        "defense": 65,
+        "stats": {
+          "vitality": 40,
+          "maxstamina": 120,
+          "item_armor_percent": 140,
+          "damageresist": 15,
+          "hpregen": 13,
+          "item_fastergethitrate": 10
+        },
+        "uniqueValues": [
+          140,
+          40,
+          120,
+          10,
+          15,
+          13
+        ],
+        "description": ""
+      },
+      "46": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 1,
+        "stats": {
+          "maxhp": 20,
+          "tohit": 20,
+          "maxdamage": 3
+        },
+        "mods": {
+          "mp256": [
+            20,
+            3
+          ],
+          "ms349": [
+            20
+          ]
+        },
+        "description": ""
+      },
+      "47": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "48": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "49": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "50": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "51": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "7sp",
+        "ilvl": 99,
+        "quality": 6,
+        "unique": "unique296",
+        "sockets": 1,
+        "stats": {
+          "item_maxdamage_percent": 230,
+          "item_mindamage_percent": 230,
+          "fireresist": 20,
+          "firemindam": 222,
+          "firemaxdam": 333,
+          "lifedrainmindam": 13,
+          "item_demondamage_percent": 123,
+          "item_charged_skill#52#23": 20,
+          "item_replenish_durability": 5,
+          "item_undeaddamage_percent": 50
+        },
+        "uniqueValues": [
+          230,
+          222,
+          13,
+          20,
+          5,
+          123,
+          20
+        ],
+        "description": ""
+      },
+      "52": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "mp5",
+        "quality": 1,
+        "description": ""
+      },
+      "53": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "mp5",
+        "quality": 1,
+        "description": ""
+      },
+      "54": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rvl",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "55": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rvl",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "56": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rvl",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "57": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "tsc",
+        "quality": 1,
+        "description": ""
+      },
+      "58": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "tsc",
+        "quality": 1,
+        "description": ""
+      },
+      "59": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "tsc",
+        "quality": 1,
+        "description": ""
+      },
+      "60": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "tsc",
+        "quality": 1,
+        "description": ""
+      },
+      "61": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "mp5",
+        "quality": 1,
+        "description": ""
+      },
+      "62": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "mp5",
+        "quality": 1,
+        "description": ""
+      },
+      "63": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "box",
+        "ilvl": 1,
+        "quality": 1,
+        "stats": {},
+        "description": ""
+      },
+      "64": {
+        "unidentified": false,
+        "ethereal": true,
+        "base": "7p7",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword134",
+        "sockets": 4,
+        "stats": {
+          "item_maxdamage_percent": 15,
+          "item_mindamage_percent": 15,
+          "item_maxdurability_percent": 15,
+          "lightmindam": 50,
+          "lightmaxdam": 280,
+          "hpregen": 8,
+          "item_tohit_percent": 300,
+          "item_aura#113": 20,
+          "item_skillongethit#51#25": 17,
+          "item_find_gold_perlevel": 15,
+          "item_damage_demon_perlevel": 8
+        },
+        "socketedItems": [
+          65,
+          66,
+          67,
+          68
+        ],
+        "superior": {
+          "qm006": [
+            15,
+            15
+          ]
+        },
+        "uniqueValues": [
+          8,
+          50,
+          300,
+          20,
+          17,
+          8,
+          15
+        ],
+        "description": ""
+      },
+      "65": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r32",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "66": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r29",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "67": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r16",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "68": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r28",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "69": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "uit",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword155",
+        "defense": 148,
+        "sockets": 4,
+        "stats": {
+          "item_armor_percent": 15,
+          "toblock": 15,
+          "item_maxdurability_percent": 15,
+          "item_fasterblockrate": 15,
+          "vitality": 22,
+          "maxmana": 112,
+          "armorclass_vs_missile": 250,
+          "item_fastergethitrate": 55,
+          "item_fastercastrate": 35,
+          "item_allskills": 2,
+          "item_absorbmagic": 8
+        },
+        "socketedItems": [
+          70,
+          71,
+          72,
+          73
+        ],
+        "superior": {
+          "qm007": [
+            15,
+            15
+          ]
+        },
+        "uniqueValues": [
+          55,
+          112,
+          250,
+          22,
+          35,
+          8,
+          2
+        ],
+        "description": ""
+      },
+      "70": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r07",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "71": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r10",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "72": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r09",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "73": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r11",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "74": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "fla",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword039",
+        "sockets": 5,
+        "stats": {
+          "item_maxdamage_percent": 239,
+          "item_mindamage_percent": 239,
+          "item_nonclassskill#149": 6,
+          "item_nonclassskill#155": 6,
+          "hpregen": 12,
+          "item_fasterattackrate": 40,
+          "item_nonclassskill#146": 4,
+          "item_allskills": 1,
+          "item_undeaddamage_percent": 50
+        },
+        "socketedItems": [
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "superior": {
+          "qm001": [
+            1
+          ]
+        },
+        "uniqueValues": [
+          40,
+          240,
+          1,
+          6,
+          6,
+          4,
+          12
+        ],
+        "description": ""
+      },
+      "75": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r11",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "76": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r08",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "77": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r23",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "78": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r24",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "79": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r27",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "80": {
+        "unidentified": false,
+        "ethereal": true,
+        "base": "7bt",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword046",
+        "sockets": 5,
+        "stats": {
+          "item_maxdamage_percent": 385,
+          "item_mindamage_percent": 385,
+          "item_maxdurability_percent": 15,
+          "item_crushingblow": 50,
+          "item_indesctructible": 1,
+          "item_skillonattack#55#25": 18,
+          "item_skillondeath#53#100": 44,
+          "item_charged_skill#85#22": 15,
+          "item_deadlystrike_perlevel": 4
+        },
+        "socketedItems": [
+          81,
+          82,
+          83,
+          84,
+          85
+        ],
+        "superior": {
+          "qm006": [
+            15,
+            15
+          ]
+        },
+        "uniqueValues": [
+          385,
+          4,
+          15,
+          18,
+          44,
+          50,
+          1
+        ],
+        "description": ""
+      },
+      "81": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r15",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "82": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r01",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "83": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r26",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "84": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r09",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "85": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r25",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "86": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "wac",
+        "ilvl": 41,
+        "quality": 6,
+        "unique": "unique410",
+        "defense": 141,
+        "sockets": 1,
+        "stats": {
+          "item_armor_percent": 170,
+          "item_maxdamage_percent": 115,
+          "item_mindamage_percent": 115,
+          "item_magicbonus": 25,
+          "item_addclassskills#7": 2,
+          "item_fastergethitrate": 30,
+          "item_fastercastrate": 30,
+          "item_tohit_percent": 72,
+          "item_skillongethit#59#15": 28,
+          "passive_mag_pierce": 20
+        },
+        "socketedItems": [
+          87
+        ],
+        "uniqueValues": [
+          2,
+          28,
+          30,
+          30,
+          115,
+          70,
+          170,
+          20,
+          25
+        ],
+        "description": ""
+      },
+      "87": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r22",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "88": {
+        "unidentified": false,
+        "ethereal": true,
+        "base": "usk",
+        "ilvl": 99,
+        "quality": 6,
+        "unique": "unique345",
+        "defense": 154,
+        "sockets": 1,
+        "stats": {
+          "strength": 30,
+          "item_armor_percent": 150,
+          "fireresist": -30,
+          "poisonresist": 70,
+          "maxpoisonresist": 10,
+          "lifedrainmindam": 10,
+          "item_fasterattackrate": 20,
+          "item_allskills": 2,
+          "item_skillongethit#92#15": 15,
+          "item_charged_skill#278#3": 20
+        },
+        "socketedItems": [
+          89
+        ],
+        "uniqueValues": [
+          150,
+          70,
+          2,
+          10,
+          20,
+          30,
+          15,
+          3,
+          10,
+          -30
+        ],
+        "description": ""
+      },
+      "89": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "jew",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 4,
+        "stats": {
+          "fireresist": 30,
+          "item_fasterattackrate": 15
+        },
+        "mods": {
+          "mp167": [
+            8
+          ],
+          "ms171": [
+            15
+          ]
+        },
+        "description": ""
+      },
+      "90": {
+        "unidentified": false,
+        "ethereal": true,
+        "base": "utp",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword040",
+        "defense": 524,
+        "sockets": 4,
+        "stats": {
+          "item_armor_percent": 85,
+          "item_maxdurability_percent": 15,
+          "strength": 20,
+          "fireresist": 50,
+          "lightresist": 50,
+          "coldresist": 50,
+          "poisonresist": 50,
+          "lifedrainmindam": 8,
+          "item_demondamage_percent": 200,
+          "item_undeaddamage_percent": 100,
+          "item_allskills": 2
+        },
+        "socketedItems": [
+          91,
+          92,
+          93,
+          94
+        ],
+        "superior": {
+          "qm007": [
+            15,
+            15
+          ]
+        },
+        "uniqueValues": [
+          50,
+          70,
+          200,
+          100,
+          8,
+          2,
+          20
+        ],
+        "description": ""
+      },
+      "91": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r14",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "92": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r22",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "93": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r30",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "94": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r24",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "95": {
+        "unidentified": false,
+        "ethereal": true,
+        "base": "7sr",
+        "ilvl": 99,
+        "quality": 6,
+        "unique": "unique382",
+        "sockets": 1,
+        "stats": {
+          "item_maxdamage_percent": 230,
+          "item_mindamage_percent": 230,
+          "poisonmindam": 403,
+          "poisonmaxdam": 403,
+          "poisonlength": 250,
+          "item_fasterattackrate": 30,
+          "item_ignoretargetac": 1,
+          "item_allskills": 4,
+          "item_deadlystrike": 50
+        },
+        "socketedItems": [
+          96
+        ],
+        "uniqueValues": [
+          230,
+          403,
+          50,
+          1,
+          4,
+          30
+        ],
+        "description": ""
+      },
+      "96": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cjw",
+        "ilvl": 99,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique424",
+        "stats": {
+          "item_maxdamage_percent": 50,
+          "item_mindamage_percent": 50,
+          "mindamage": 10,
+          "maxdamage": 30,
+          "item_goldbonus": 44,
+          "item_magicbonus": 34,
+          "item_addexperience": 3,
+          "item_skillongethit#267#1": 15,
+          "passive_dmg_pierce": 10
+        },
+        "uniqueValues": [
+          15,
+          50,
+          10,
+          10,
+          3,
+          34,
+          44
+        ],
+        "description": ""
+      }
+    },
+    "state": {
+      "name": "LumberJack",
+      "class": "war",
+      "level": 99,
+      "stats": {
+        "str": 86,
+        "dex": 0,
+        "int": 0,
+        "vit": 419
+      },
+      "skills": {
+        "373": 1,
+        "374": 10,
+        "375": 1,
+        "376": 1,
+        "377": 1,
+        "378": 17,
+        "379": 1,
+        "380": 1,
+        "381": 20,
+        "382": 15,
+        "383": 1,
+        "384": 1,
+        "385": 1,
+        "387": 1,
+        "388": 1,
+        "389": 12,
+        "390": 1,
+        "391": 1,
+        "392": 20,
+        "393": 1,
+        "396": 1,
+        "400": 1
+      },
+      "items": {
+        "tors": 1,
+        "head": 6,
+        "neck": 8,
+        "feet": 9,
+        "lrin": 10,
+        "rrin": 11,
+        "glov": 12,
+        "belt": 13,
+        "larm2": 69,
+        "rarm2": 74,
+        "rarm": 80,
+        "larm": 86
+      },
+      "inventory": [
+        63,
+        null,
+        39,
+        40,
+        41,
+        42,
+        16,
+        17,
+        18,
+        19,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        14,
+        15,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        46,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "cube": [],
+      "stash": [
+        44,
+        null,
+        null,
+        null,
+        21,
+        20,
+        30,
+        null,
+        45,
+        null,
+        null,
+        null,
+        23,
+        28,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        24,
+        29,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        25,
+        51,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        26,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        64,
+        null,
+        null,
+        null,
+        null,
+        27,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        43,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        22
+      ],
+      "belt": [
+        54,
+        47,
+        52,
+        57,
+        55,
+        48,
+        53,
+        58,
+        56,
+        49,
+        61,
+        59,
+        null,
+        50,
+        62,
+        60
+      ],
+      "sharedStash": [],
+      "active": {},
+      "merc": "35",
+      "mercLevel": 98,
+      "mercItems": {
+        "head": 88,
+        "tors": 90,
+        "rarm": 95
+      },
+      "difficulty": 2,
+      "weaponSet": 0,
+      "quests": [
+        {
+          "denofevil": true,
+          "radamentslair": true,
+          "thegoldenbird": true,
+          "lamessenstome": true,
+          "thefallenangel": true,
+          "prisonofice": true
+        },
+        {
+          "denofevil": true,
+          "radamentslair": true,
+          "thegoldenbird": true,
+          "lamessenstome": true,
+          "thefallenangel": true,
+          "prisonofice": true
+        },
+        {
+          "denofevil": true,
+          "radamentslair": true,
+          "thegoldenbird": true,
+          "lamessenstome": true,
+          "thefallenangel": true,
+          "prisonofice": true
+        }
+      ],
+      "extraSections": [
+        1,
+        0,
+        108,
+        102,
+        1,
+        0,
+        24,
+        0,
+        1,
+        0,
+        223,
+        1,
+        42,
+        42,
+        8,
+        0,
+        16,
+        0,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        127,
+        0,
+        0,
+        0,
+        85,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        94,
+        1,
+        0,
+        0,
+        94,
+        1,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        6,
+        27,
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        142,
+        55,
+        37,
+        103,
+        102,
+        6,
+        0,
+        56,
+        139,
+        0,
+        14,
+        0,
+        112,
+        22,
+        1,
+        48,
+        168,
+        2,
+        0,
+        0,
+        104,
+        192,
+        141,
+        81,
+        0,
+        240,
+        31
+      ]
+    },
+    "author": "@Убивака"
+  },
+  {
+    "id": "d2r-warlock-microhexer",
+    "class": "war",
+    "value": "MicroHexer",
+    "skills": [
+      "Eldritch Blast",
+      "Hex Bane",
+      "Hex Purge",
+      "Mirrored Blades"
+    ],
+    "version": "d2r",
+    "items": {
+      "1": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm2",
+        "ilvl": 92,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique400",
+        "stats": {
+          "strength": 20,
+          "energy": 20,
+          "dexterity": 20,
+          "vitality": 20,
+          "fireresist": 20,
+          "lightresist": 20,
+          "coldresist": 20,
+          "poisonresist": 20,
+          "item_addclassskills#7": 3,
+          "item_lightradius": 8,
+          "item_skillonhit#197#5": 10,
+          "item_charged_skill#62#30": 10
+        },
+        "uniqueValues": [
+          7,
+          20,
+          20,
+          8,
+          10,
+          10
+        ],
+        "description": ""
+      },
+      "2": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 1,
+        "quality": 6,
+        "iconIndex": 1,
+        "unique": "unique381",
+        "stats": {
+          "strength": 20,
+          "energy": 20,
+          "dexterity": 20,
+          "vitality": 20,
+          "fireresist": 20,
+          "lightresist": 20,
+          "coldresist": 20,
+          "poisonresist": 20,
+          "item_addexperience": 10,
+          "item_allskills": 1
+        },
+        "uniqueValues": [
+          1,
+          20,
+          20,
+          10
+        ],
+        "description": ""
+      },
+      "3": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "item_addskill_tab#22": 1
+        },
+        "mods": {
+          "mp701": [
+            1
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "4": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "item_addskill_tab#22": 1
+        },
+        "mods": {
+          "mp701": [
+            1
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "5": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "item_addskill_tab#22": 1
+        },
+        "mods": {
+          "mp701": [
+            1
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "6": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "item_addskill_tab#22": 1
+        },
+        "mods": {
+          "mp701": [
+            1
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "7": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "item_addskill_tab#22": 1
+        },
+        "mods": {
+          "mp701": [
+            1
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "8": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "ulc",
+        "ilvl": 97,
+        "quality": 6,
+        "unique": "unique373",
+        "defense": 62,
+        "stats": {
+          "item_armor_percent": 120,
+          "item_maxmana_percent": 5,
+          "item_fastercastrate": 20,
+          "item_allskills": 1,
+          "item_slow": 10,
+          "item_charged_skill#278#3": 11
+        },
+        "uniqueValues": [
+          120,
+          20,
+          3,
+          1,
+          10,
+          5
+        ],
+        "description": ""
+      },
+      "9": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xtb",
+        "ilvl": 98,
+        "quality": 6,
+        "unique": "unique240",
+        "defense": 47,
+        "stats": {
+          "strength": 10,
+          "vitality": 10,
+          "item_armor_percent": 190,
+          "mindamage": 15,
+          "maxdamage": 25,
+          "maxdurability": 30,
+          "item_attackertakesdamage": 10,
+          "item_magicbonus": 50,
+          "item_fastermovevelocity": 25,
+          "item_staminadrainpct": 40
+        },
+        "uniqueValues": [
+          10,
+          10,
+          50,
+          30,
+          25,
+          190,
+          15,
+          10,
+          40
+        ],
+        "description": ""
+      },
+      "10": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "amu",
+        "ilvl": 99,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique272",
+        "stats": {
+          "strength": 5,
+          "energy": 5,
+          "dexterity": 5,
+          "vitality": 5,
+          "fireresist": 30,
+          "lightresist": 30,
+          "coldresist": 30,
+          "poisonresist": 30,
+          "item_allskills": 2
+        },
+        "uniqueValues": [
+          2,
+          30,
+          5,
+          5,
+          5,
+          5
+        ],
+        "description": ""
+      },
+      "11": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rin",
+        "ilvl": 99,
+        "quality": 6,
+        "iconIndex": 2,
+        "unique": "unique122",
+        "stats": {
+          "maxmana": 20,
+          "lightmindam": 1,
+          "lightmaxdam": 12,
+          "item_maxmana_percent": 25,
+          "item_allskills": 1
+        },
+        "uniqueValues": [
+          20,
+          25,
+          1,
+          1,
+          12
+        ],
+        "description": ""
+      },
+      "12": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rin",
+        "ilvl": 99,
+        "quality": 6,
+        "iconIndex": 2,
+        "unique": "unique122",
+        "stats": {
+          "maxmana": 20,
+          "lightmindam": 1,
+          "lightmaxdam": 12,
+          "item_maxmana_percent": 25,
+          "item_allskills": 1
+        },
+        "uniqueValues": [
+          20,
+          25,
+          1,
+          1,
+          12
+        ],
+        "description": ""
+      },
+      "13": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xmg",
+        "ilvl": 99,
+        "quality": 5,
+        "unique": "set088",
+        "defense": 44,
+        "stats": {
+          "armorclass": 30,
+          "coldresist": 30,
+          "item_fastercastrate": 20,
+          "item_addskill_tab#6": 2,
+          "passive_pois_mastery": 25
+        },
+        "uniqueValues": [
+          30,
+          20,
+          30,
+          2
+        ],
+        "description": ""
+      },
+      "14": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "15": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "16": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "17": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "18": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "19": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "20": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "21": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "22": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xtp",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword059",
+        "defense": 261,
+        "sockets": 3,
+        "stats": {
+          "item_armor_percent": 15,
+          "armorclass": 775,
+          "item_healafterkill": 14,
+          "item_fastermovevelocity": 45,
+          "item_nonclassskill#54": 1,
+          "item_allskills": 2,
+          "item_strength_perlevel": 6,
+          "item_find_magic_perlevel": 8
+        },
+        "socketedItems": [
+          23,
+          24,
+          25
+        ],
+        "superior": {
+          "qm002": [
+            15
+          ]
+        },
+        "uniqueValues": [
+          775,
+          14,
+          45,
+          6,
+          2,
+          8,
+          1
+        ],
+        "description": ""
+      },
+      "23": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r31",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "24": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r06",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "25": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r30",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "26": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cs2",
+        "ilvl": 69,
+        "quality": 6,
+        "iconIndex": 1,
+        "unique": "unique437",
+        "stats": {
+          "maxhp": 59,
+          "magic_damage_reduction": 9,
+          "magicresist": -45,
+          "item_goldbonus": 26,
+          "item_fastergethitrate": 24,
+          "item_pierce_magic_immunity": 300,
+          "passive_mag_mastery": 15
+        },
+        "uniqueValues": [
+          300,
+          -45,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "description": ""
+      },
+      "27": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "item_addskill_tab#22": 1
+        },
+        "mods": {
+          "mp701": [
+            1
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "28": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "item_addskill_tab#22": 1
+        },
+        "mods": {
+          "mp701": [
+            1
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "29": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "amu",
+        "ilvl": 90,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique417",
+        "stats": {
+          "magic_damage_reduction": 12,
+          "lightresist": 40,
+          "item_maxmana_percent": 15,
+          "item_fastercastrate": 10,
+          "item_skillonhit#399#4": 19,
+          "passive_mag_mastery": 10
+        },
+        "uniqueValues": [
+          19,
+          10,
+          10,
+          40,
+          15,
+          12
+        ],
+        "description": ""
+      },
+      "30": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm3",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "maxhp": 40,
+          "item_addskill_tab#22": 1
+        },
+        "mods": {
+          "mp701": [
+            1
+          ],
+          "ms338": [
+            40
+          ]
+        },
+        "description": ""
+      },
+      "31": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cm1",
+        "ilvl": 99,
+        "quality": 3,
+        "iconIndex": 0,
+        "stats": {
+          "fireresist": 5,
+          "lightresist": 5,
+          "coldresist": 5,
+          "poisonresist": 5,
+          "item_magicbonus": 7
+        },
+        "mods": {
+          "mp322": [
+            5
+          ],
+          "ms291": [
+            7
+          ]
+        },
+        "description": ""
+      },
+      "32": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rvl",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "33": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rvl",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "34": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rvl",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "35": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "rvl",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "36": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "37": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "38": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "39": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "hp5",
+        "quality": 1,
+        "description": ""
+      },
+      "40": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "mp5",
+        "quality": 1,
+        "description": ""
+      },
+      "41": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "mp5",
+        "quality": 1,
+        "description": ""
+      },
+      "42": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "mp5",
+        "quality": 1,
+        "description": ""
+      },
+      "43": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "box",
+        "ilvl": 1,
+        "quality": 1,
+        "stats": {},
+        "description": ""
+      },
+      "44": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xsk",
+        "ilvl": 41,
+        "quality": 6,
+        "unique": "unique419",
+        "defense": 86,
+        "sockets": 1,
+        "stats": {
+          "item_armor_percent": 215,
+          "item_fasterattackrate": 20,
+          "item_fastercastrate": 20,
+          "item_allskills": 1,
+          "item_manaafterkill": 6,
+          "passive_fire_pierce": 8,
+          "passive_mag_pierce": 8
+        },
+        "socketedItems": [
+          45
+        ],
+        "uniqueValues": [
+          1,
+          8,
+          8,
+          20,
+          20,
+          215,
+          6
+        ],
+        "description": ""
+      },
+      "45": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "cjw",
+        "ilvl": 99,
+        "quality": 6,
+        "iconIndex": 0,
+        "unique": "unique425",
+        "stats": {
+          "magicmindam": 15,
+          "magicmaxdam": 35,
+          "item_goldbonus": 41,
+          "item_magicbonus": 25,
+          "item_addexperience": 3,
+          "item_skillongethit#387#1": 25,
+          "passive_mag_mastery": 10,
+          "passive_mag_pierce": 10
+        },
+        "uniqueValues": [
+          25,
+          10,
+          15,
+          10,
+          3,
+          25,
+          41
+        ],
+        "description": ""
+      },
+      "46": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "ci3",
+        "ilvl": 85,
+        "quality": 3,
+        "defense": 60,
+        "sockets": 2,
+        "stats": {
+          "item_fastercastrate": 20,
+          "item_addskill_tab#22": 3
+        },
+        "socketedItems": [
+          47,
+          48
+        ],
+        "mods": {
+          "mp438": [
+            3
+          ],
+          "ms175": [
+            20
+          ]
+        },
+        "description": ""
+      },
+      "47": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r24",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "48": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r24",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "49": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xsh",
+        "ilvl": 97,
+        "quality": 6,
+        "unique": "unique230",
+        "defense": 150,
+        "sockets": 1,
+        "stats": {
+          "energy": 10,
+          "item_armor_percent": 130,
+          "item_maxmana_percent": 10,
+          "item_lightradius": 1,
+          "item_fastercastrate": 20,
+          "item_allskills": 1,
+          "item_manaafterkill": 5
+        },
+        "uniqueValues": [
+          1,
+          1,
+          20,
+          5,
+          130,
+          10,
+          10
+        ],
+        "description": ""
+      },
+      "50": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "fla",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword039",
+        "sockets": 5,
+        "stats": {
+          "item_maxdamage_percent": 239,
+          "item_mindamage_percent": 239,
+          "item_nonclassskill#149": 6,
+          "item_nonclassskill#155": 6,
+          "hpregen": 12,
+          "item_fasterattackrate": 40,
+          "item_nonclassskill#146": 4,
+          "item_allskills": 1,
+          "item_undeaddamage_percent": 50
+        },
+        "socketedItems": [
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "superior": {
+          "qm001": [
+            1
+          ]
+        },
+        "uniqueValues": [
+          40,
+          240,
+          1,
+          6,
+          6,
+          4,
+          12
+        ],
+        "description": ""
+      },
+      "51": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r11",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "52": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r08",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "53": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r23",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "54": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r24",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "55": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r27",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "56": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "tsc",
+        "quality": 1,
+        "description": ""
+      },
+      "57": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "7kr",
+        "ilvl": 41,
+        "quality": 7,
+        "unique": "runeword182",
+        "sockets": 3,
+        "stats": {
+          "item_singleskill#389": 3,
+          "strength": 8,
+          "energy": 8,
+          "dexterity": 8,
+          "vitality": 8,
+          "item_nonclassskill#402": 1,
+          "item_fastercastrate": 40,
+          "item_allskills": 2,
+          "item_charged_skill#87#4": 35,
+          "passive_mag_mastery": 15
+        },
+        "socketedItems": [
+          58,
+          59,
+          60
+        ],
+        "uniqueValues": [
+          2,
+          40,
+          15,
+          1,
+          8,
+          4
+        ],
+        "staff": {
+          "staff389": [
+            3
+          ]
+        },
+        "description": ""
+      },
+      "58": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r10",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "59": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r33",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "60": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r24",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "61": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "wac",
+        "ilvl": 41,
+        "quality": 6,
+        "unique": "unique410",
+        "defense": 141,
+        "sockets": 1,
+        "stats": {
+          "item_armor_percent": 170,
+          "item_maxdamage_percent": 115,
+          "item_mindamage_percent": 115,
+          "item_magicbonus": 25,
+          "item_addclassskills#7": 2,
+          "item_fastergethitrate": 30,
+          "item_fastercastrate": 30,
+          "item_tohit_percent": 72,
+          "item_skillongethit#59#15": 28,
+          "passive_mag_pierce": 20
+        },
+        "socketedItems": [
+          62
+        ],
+        "uniqueValues": [
+          2,
+          28,
+          30,
+          30,
+          115,
+          70,
+          170,
+          20,
+          25
+        ],
+        "description": ""
+      },
+      "62": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r22",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "63": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "xsk",
+        "ilvl": 41,
+        "quality": 7,
+        "unique": "runeword203",
+        "defense": 86,
+        "sockets": 3,
+        "stats": {
+          "item_armor_percent": 75,
+          "poisonresist": 11,
+          "item_maxhp_percent": 5,
+          "item_poisonlengthresist": 50,
+          "item_aura#109": 1
+        },
+        "socketedItems": [
+          64,
+          65,
+          66
+        ],
+        "uniqueValues": [
+          5,
+          75,
+          11,
+          50,
+          1
+        ],
+        "description": ""
+      },
+      "64": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r13",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "65": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r16",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "66": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r07",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "67": {
+        "unidentified": false,
+        "ethereal": true,
+        "base": "utp",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword040",
+        "defense": 524,
+        "sockets": 4,
+        "stats": {
+          "item_armor_percent": 85,
+          "item_maxdurability_percent": 15,
+          "strength": 20,
+          "fireresist": 50,
+          "lightresist": 50,
+          "coldresist": 50,
+          "poisonresist": 50,
+          "lifedrainmindam": 8,
+          "item_demondamage_percent": 200,
+          "item_undeaddamage_percent": 100,
+          "item_allskills": 2
+        },
+        "socketedItems": [
+          68,
+          69,
+          70,
+          71
+        ],
+        "superior": {
+          "qm007": [
+            15,
+            15
+          ]
+        },
+        "uniqueValues": [
+          50,
+          70,
+          200,
+          100,
+          8,
+          2,
+          20
+        ],
+        "description": ""
+      },
+      "68": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r14",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "69": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r22",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "70": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r30",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "71": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r24",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "72": {
+        "unidentified": false,
+        "ethereal": true,
+        "base": "7pa",
+        "ilvl": 90,
+        "quality": 7,
+        "unique": "runeword088",
+        "sockets": 4,
+        "stats": {
+          "strength": 5,
+          "energy": 5,
+          "dexterity": 5,
+          "vitality": 5,
+          "item_maxdamage_percent": 260,
+          "item_mindamage_percent": 260,
+          "item_magicbonus": 23,
+          "item_nonclassskill#9": 6,
+          "item_fastercastrate": 35,
+          "item_tohit_percent": 250,
+          "item_aura#120": 17
+        },
+        "socketedItems": [
+          73,
+          74,
+          75,
+          76
+        ],
+        "uniqueValues": [
+          260,
+          250,
+          23,
+          6,
+          35,
+          17,
+          5
+        ],
+        "description": ""
+      },
+      "73": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r08",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "74": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r03",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "75": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r07",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      },
+      "76": {
+        "unidentified": false,
+        "ethereal": false,
+        "base": "r12",
+        "quality": 1,
+        "quantity": 0,
+        "description": ""
+      }
+    },
+    "state": {
+      "name": "MicroHexer",
+      "class": "war",
+      "level": 99,
+      "stats": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "vit": 505
+      },
+      "skills": {
+        "373": 1,
+        "374": 10,
+        "375": 1,
+        "376": 1,
+        "377": 1,
+        "378": 1,
+        "379": 1,
+        "380": 1,
+        "381": 1,
+        "382": 3,
+        "383": 1,
+        "384": 20,
+        "385": 20,
+        "387": 1,
+        "388": 1,
+        "389": 20,
+        "390": 1,
+        "391": 1,
+        "392": 20,
+        "393": 1,
+        "396": 1,
+        "400": 1
+      },
+      "items": {
+        "belt": 8,
+        "feet": 9,
+        "neck": 10,
+        "lrin": 11,
+        "rrin": 12,
+        "glov": 13,
+        "tors": 22,
+        "head": 44,
+        "larm2": 49,
+        "rarm2": 50,
+        "rarm": 57,
+        "larm": 61
+      },
+      "inventory": [
+        43,
+        null,
+        3,
+        4,
+        5,
+        6,
+        7,
+        27,
+        28,
+        26,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        31,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "cube": [],
+      "stash": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        46,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        29,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        30
+      ],
+      "belt": [
+        36,
+        32,
+        40,
+        56,
+        37,
+        33,
+        41,
+        null,
+        38,
+        34,
+        42,
+        null,
+        39,
+        35
+      ],
+      "sharedStash": [],
+      "active": {},
+      "merc": "12",
+      "mercLevel": 98,
+      "mercItems": {
+        "head": 63,
+        "tors": 67,
+        "rarm": 72
+      },
+      "difficulty": 2,
+      "weaponSet": 0,
+      "quests": [
+        {
+          "denofevil": true,
+          "radamentslair": true,
+          "thegoldenbird": true,
+          "lamessenstome": true,
+          "thefallenangel": true,
+          "prisonofice": true
+        },
+        {
+          "denofevil": true,
+          "radamentslair": true,
+          "thegoldenbird": true,
+          "lamessenstome": true,
+          "thefallenangel": true,
+          "prisonofice": true
+        },
+        {
+          "denofevil": true,
+          "radamentslair": true,
+          "thegoldenbird": true,
+          "lamessenstome": true,
+          "thefallenangel": true,
+          "prisonofice": true
+        }
+      ],
+      "extraSections": [
+        1,
+        0,
+        108,
+        102,
+        1,
+        0,
+        24,
+        0,
+        1,
+        0,
+        217,
+        1,
+        31,
+        235,
+        8,
+        0,
+        16,
+        0,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        124,
+        0,
+        0,
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        94,
+        1,
+        0,
+        0,
+        94,
+        1,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        6,
+        27,
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        92,
+        43,
+        191,
+        103,
+        102,
+        6,
+        0,
+        208,
+        137,
+        0,
+        14,
+        0,
+        160,
+        19,
+        1,
+        48,
+        160,
+        2,
+        0,
+        0,
+        104,
+        160,
+        70,
+        49,
+        0,
+        240,
+        31
+      ]
+    },
+    "author": "@Убивака"
+  }
+]
